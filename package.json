@@ -48,7 +48,7 @@
         "@babylonjs/inspector": "^9.30.0",
         "@types/node": "^26.6.5",
         "typescript": "^7.0.2",
-        "vite": "^8.3.4",
+        "vite": "^8.4.6",
         "vite-plugin-static-copy": "^4.1.1",
         "vitest": "^5.0.4"
     }
